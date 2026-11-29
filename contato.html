@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Duilio Anholetti</title>
+    <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header><h2 class="logo">Duilio Anholetti</h2><button id="menu-botao" aria-label="Abrir menu">☰</button><nav id="menu"><a href="index.html">Início</a><a href="sobre.html">Sobre mim</a><a href="projetos.html">Projetos</a><a href="contato.html">Contato</a></nav></header>
+    <main class="pagina">
+        <section><h1>Contato</h1><p>Entre em contato comigo pelas minhas redes sociais.</p></section>
+        <section class="contato">
+            <article class="card"><h2>Minhas redes sociais</h2><p>Você pode acessar meus perfis pelos links abaixo:</p><ul><li><a href="https://www.linkedin.com/in/duilio-anholetti-46b1693a5/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li><li><a href="https://github.com/duilioanholetti" target="_blank" rel="noopener noreferrer">GitHub</a></li><li><a href="mailto:anholettiduilio2@gmail.com">Gmail</a></li></ul></article>
+            <form class="card" id="formulario"><h2>Envie uma mensagem</h2><label for="nome">Nome:</label><input type="text" id="nome" required><label for="email">E-mail:</label><input type="email" id="email" required><label for="data">Data de nascimento:</label><input type="date" id="data"><label for="assunto">Assunto:</label><select id="assunto" required><option value="">Selecione</option><option value="projeto">Projetos</option><option value="duvida">Dúvidas</option><option value="outro">Outros</option></select><label for="mensagem">Mensagem:</label><textarea id="mensagem" rows="5" required></textarea><button type="submit" class="botao">Enviar</button><p id="resposta"></p></form>
+        </section>
+    </main>
+    <footer><p>2026 - Duilio Anholetti</p><a href="index.html">Voltar ao início</a></footer>
+</body>
+</html>
